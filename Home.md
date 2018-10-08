@@ -1,1 +1,6 @@
-Welcome to the gomosaic wiki!
+Welcome to the gomosaic documentation. Here you find some end user documentation.
+
+ - [Examples](Examples)
+ - Usage
+ - License
+
