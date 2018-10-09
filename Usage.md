@@ -1,4 +1,5 @@
 
+
 The package contains a main file in `cmd/mosaic/mosaic.go`. You can compile this file to an executable `mosaic` or `mosaic.exe` on Windows, or use one of the pre-compiled files on the [releases page](https://github.com/FabianWe/gomosaic/releases). 
 ## Commands
 The program currently is only available in command line mode. Here is an example that uses the interactive mode of the program (just start the executable mentioned above). Enter the commands after `>>>`.
@@ -20,6 +21,23 @@ Mosaic saved to mosaic.jpg
 There is also an easier way to achieve this if you're starting the program from the command line:
 
     ./mosaic simple ~/Pictures/mosaic/ cat.jpg mosaic.jpg 20x30
+
+## Windows Users
+For all paths the backslash \ must be escaped by \\ (backslash is used as an escape character for quotes). Thus something like this should work:
+```
+>>> storage load C:\\Users\\John\\Pictures 
+```
+The nicest way is to use the power shell: Click the Windows button and search for Power Shell, start the powershell and use it like
+```
+PS > cd PATH-TO-gomosaic.exe
+PS > .\gmosaic.exe
+```
+Or you can just double click on gomosaic.exe, probably a security warning will pop-up, just click "More Info" (or something like that) and open it anyway. A command prompt will appear.
+For example
+```
+PS > cd C:\Users\John\Downloads\
+PS > .\gomosaic
+```
 ## REPL
 The first example runs the mosaic generator in an interactive mode, called REPL. Use `>>> help` to show a list of commands, here's the workflow:
 First create an image index with the storage command:
