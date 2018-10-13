@@ -16,6 +16,8 @@ Reading image cat.jpg
 
 Selecting database images for tiles
 [...]
+Composing mosaic
+[...]
 Mosaic saved to mosaic.jpg
 ```
 There is also an easier way to achieve this if you're starting the program from the command line:
