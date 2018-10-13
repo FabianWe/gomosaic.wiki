@@ -36,10 +36,7 @@ PS > .\mosaic.exe
 ```
 Or you can just double click on mosaic.exe, probably a security warning will pop-up, just click "More Info" (or something like that) and open it anyway. A command prompt will appear.
 For example
-```
-PS > cd C:\Users\John\Downloads\
-PS > .\mosaic.exe
-```
+
 ## REPL
 The first example runs the mosaic generator in an interactive mode, called REPL. Use `>>> help` to show a list of commands, here's the workflow:
 First create an image index with the storage command:
